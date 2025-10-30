@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa9c78805b046ca43a4a44c77fbaf829, type: 3}
+  m_Name: ui_icon_helmet_pumpkin
+  m_EditorClassIdentifier: 
+  sliceName: ui_icon_helmet_pumpkin
+  icon: {fileID: 21300000, guid: 8364ff9958035174fa3ac855ad2d4f6b, type: 3}
+  rewardAmount: 1
+  isBomb: 0
